@@ -14,7 +14,6 @@ def main():
 
     emails = load_emails("data/emails.json")
 
-    # Process emails
     for email in emails:
         service.process_email(email)
 

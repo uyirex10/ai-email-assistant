@@ -1,17 +1,12 @@
-# Python
 __pycache__/
 *.pyc
 
-# Virtual env
 .venv/
 
-# Environment variables
 .env
 
-# Database
 cache.db
 
-# OS
 .DS_Store
 Thumbs.db
 .idea/
